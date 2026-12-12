@@ -13,32 +13,35 @@
     "red": {
       "name": "Tommy",
       "discordId": "251120134381502464",
-      "rules": ["Conquest - Play with 2 decks, you must win 1 game with each deck"]
+      "rules": ["Conquest - Play with 2 decks, you must win 1 game with each deck."]
     },
     "blue": {
       "name": "Jake",
       "discordId": "128986765846380548",
-      "rules": []
+      "rules": ["Chess Clock - Each player is given a total of 20 minutes to complete the match, bouncing time back and forth (clock to be provided). Running out of time results in a game loss."]
     },
     "green": {
       "name": "Jace",
       "discordId": "306992327409532938",
-      "rules": ["Flipped - Start the game with your deck and security face up"]
+      "rules": ["Flipped - Start the game with your deck and security face up."]
     },
     "black": {
       "name": "Mike",
       "discordId": "222167341029523468",
-      "rules": ["Pauper - Rare and under only, No promos, No LM (ST, BT, EX sets only)"]
+      "rules": ["Pauper - Rare and under only, No promos, No LM (ST, BT, EX sets only)."]
     },
     "purple": {
       "name": "Nick L",
       "discordId": "310198193604395009",
-      "rules": []
+      "rules": [
+        "All Digimon in the Battle Area gain: [On Deletion] Trash the top 3 cards of your deck.",
+        "[Start of Your Turn] If you have 10 or more cards in trash, you may add a digimon from trash to hand instead of your normal draw phase."
+      ]
     },
     "yellow": {
       "name": "Izaya",
       "discordId": "240539328789348353",
-      "rules": []
+      "rules": ["Evolution Specialist - Deck must contain at least 12 cards with non standard evolution types: (DNA, Blast, App Fuse, Arts"]
     }
   },
 
